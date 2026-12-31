@@ -1,0 +1,5 @@
+.login-page{min-height:100dvh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at top right,#283321,#101113 65%)}
+.login-card{width:min(100%,420px);padding:clamp(22px,5vw,34px);border:1px solid #48513b;background:#181b1a;border-radius:14px;box-shadow:0 18px 55px #0006}
+.login-card .brand{margin-bottom:27px}.login-card h1{font-size:clamp(1.6rem,6vw,2.2rem);margin:0 0 19px}
+.login-card form{display:flex;flex-direction:column;gap:8px}.login-card label{font-size:.95rem;font-weight:700}.login-card input{width:100%;min-height:46px;margin-bottom:10px}
+.login-card .button{margin-top:12px;min-height:48px}.login-card .back-home{display:block;margin-top:20px;color:#c9fa3e}.login-card p{font-size:.9rem}

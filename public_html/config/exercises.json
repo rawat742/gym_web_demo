@@ -1,0 +1,425 @@
+[
+  {
+    "group": "Chest",
+    "name": "Flat Dumbbell Bench Press",
+    "equipment": "Dumbbell",
+    "target": "Chest, front shoulders, triceps",
+    "description": "Horizontal press on a flat bench.",
+    "cue": "Keep feet supported and use a comfortable, controlled range.",
+    "image": "assets/exercises/1.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Incline Dumbbell Press",
+    "equipment": "Dumbbell",
+    "target": "Upper chest, front shoulders",
+    "description": "Press dumbbells while supported on an inclined bench.",
+    "cue": "Set the bench to a moderate incline and avoid forcing the shoulders.",
+    "image": "assets/exercises/2.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Dumbbell Chest Fly",
+    "equipment": "Dumbbell",
+    "target": "Chest",
+    "description": "Bring the arms together in an arc while lying on a bench.",
+    "cue": "Keep a soft bend in the elbows; do not overstretch.",
+    "image": "assets/exercises/3.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Barbell Bench Press",
+    "equipment": "Barbell",
+    "target": "Chest, triceps, front shoulders",
+    "description": "A horizontal press using a barbell and bench.",
+    "cue": "Use safety catches or a trained spotter; control the bar.",
+    "image": "assets/exercises/4.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Incline Barbell Press",
+    "equipment": "Barbell",
+    "target": "Upper chest, front shoulders",
+    "description": "Barbell press on an inclined bench.",
+    "cue": "Ask a coach to set the rack height and safety catches.",
+    "image": "assets/exercises/5.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Seated Chest Press",
+    "equipment": "Machine",
+    "target": "Chest, triceps",
+    "description": "A seated press with supported back position.",
+    "cue": "Adjust seat height before starting; handles should feel comfortable.",
+    "image": "assets/exercises/6.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Pec Deck Fly",
+    "equipment": "Machine",
+    "target": "Chest",
+    "description": "Bring the machine arms toward the centre of the chest.",
+    "cue": "Adjust the seat and avoid a deep shoulder stretch.",
+    "image": "assets/exercises/7.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Cable Chest Fly",
+    "equipment": "Cable",
+    "target": "Chest",
+    "description": "Bring cable handles together in a controlled arc.",
+    "cue": "Use a stable stance; keep the elbows softly bent.",
+    "image": "assets/exercises/8.webp"
+  },
+  {
+    "group": "Chest",
+    "name": "Push-up",
+    "equipment": "Bodyweight",
+    "target": "Chest, shoulders, triceps",
+    "description": "A floor press using bodyweight.",
+    "cue": "Keep a comfortable body line; use an elevated surface if needed.",
+    "image": "assets/exercises/9.webp"
+  },
+  {
+    "group": "Back",
+    "name": "One-arm Dumbbell Row",
+    "equipment": "Dumbbell",
+    "target": "Lats, upper back",
+    "description": "Row one dumbbell while supported on a bench.",
+    "cue": "Keep the torso stable and avoid twisting.",
+    "image": "assets/exercises/10.webp"
+  },
+  {
+    "group": "Back",
+    "name": "Bent-over Barbell Row",
+    "equipment": "Barbell",
+    "target": "Lats, upper back",
+    "description": "Pull a barbell toward the torso from a hip hinge.",
+    "cue": "Learn the hinge first; avoid jerking the weight.",
+    "image": "assets/exercises/11.webp"
+  },
+  {
+    "group": "Back",
+    "name": "Lat Pulldown",
+    "equipment": "Machine",
+    "target": "Lats, upper back",
+    "description": "Pull the overhead bar down toward the upper chest.",
+    "cue": "Stay seated and avoid pulling behind the neck.",
+    "image": "assets/exercises/12.webp"
+  },
+  {
+    "group": "Back",
+    "name": "Seated Cable Row",
+    "equipment": "Cable",
+    "target": "Mid-back, lats",
+    "description": "Pull a handle toward the torso while seated.",
+    "cue": "Use a stable trunk and controlled return.",
+    "image": "assets/exercises/13.webp"
+  },
+  {
+    "group": "Back",
+    "name": "Chest-supported Row",
+    "equipment": "Machine",
+    "target": "Mid-back, lats",
+    "description": "Row from a supported position against a chest pad.",
+    "cue": "Adjust the pad and do not shrug through the movement.",
+    "image": "assets/exercises/14.webp"
+  },
+  {
+    "group": "Back",
+    "name": "Assisted Pull-up",
+    "equipment": "Machine",
+    "target": "Lats, biceps",
+    "description": "Pull the body upward with machine assistance.",
+    "cue": "Select enough assistance to move smoothly.",
+    "image": "assets/exercises/15.webp"
+  },
+  {
+    "group": "Shoulders",
+    "name": "Seated Dumbbell Shoulder Press",
+    "equipment": "Dumbbell",
+    "target": "Front and side deltoids",
+    "description": "Press dumbbells upward from shoulder height.",
+    "cue": "Keep a comfortable shoulder range and avoid leaning far back.",
+    "image": "assets/exercises/16.webp"
+  },
+  {
+    "group": "Shoulders",
+    "name": "Dumbbell Lateral Raise",
+    "equipment": "Dumbbell",
+    "target": "Side deltoids",
+    "description": "Raise dumbbells out to the sides.",
+    "cue": "Move smoothly without swinging.",
+    "image": "assets/exercises/17.webp"
+  },
+  {
+    "group": "Shoulders",
+    "name": "Dumbbell Reverse Fly",
+    "equipment": "Dumbbell",
+    "target": "Rear deltoids, upper back",
+    "description": "Open the arms out from a supported hinge.",
+    "cue": "Keep the neck relaxed and control the return.",
+    "image": "assets/exercises/18.webp"
+  },
+  {
+    "group": "Shoulders",
+    "name": "Barbell Overhead Press",
+    "equipment": "Barbell",
+    "target": "Deltoids, triceps",
+    "description": "A standing overhead barbell press.",
+    "cue": "Learn setup with a coach before progressing.",
+    "image": "assets/exercises/19.webp"
+  },
+  {
+    "group": "Shoulders",
+    "name": "Seated Shoulder Press",
+    "equipment": "Machine",
+    "target": "Deltoids, triceps",
+    "description": "Press handles overhead while seated and supported.",
+    "cue": "Adjust seat and handles to a comfortable position.",
+    "image": "assets/exercises/20.webp"
+  },
+  {
+    "group": "Shoulders",
+    "name": "Cable Face Pull",
+    "equipment": "Cable",
+    "target": "Rear deltoids, upper back",
+    "description": "Pull a rope handle toward the face from a high cable.",
+    "cue": "Use a comfortable range; avoid forcing shoulder rotation.",
+    "image": "assets/exercises/21.webp"
+  },
+  {
+    "group": "Biceps",
+    "name": "Standing Dumbbell Curl",
+    "equipment": "Dumbbell",
+    "target": "Biceps",
+    "description": "Flex the elbows to lift dumbbells.",
+    "cue": "Keep the upper arms quiet and avoid swinging.",
+    "image": "assets/exercises/22.webp"
+  },
+  {
+    "group": "Biceps",
+    "name": "Hammer Curl",
+    "equipment": "Dumbbell",
+    "target": "Biceps, brachialis, forearms",
+    "description": "Curl dumbbells with palms facing each other.",
+    "cue": "Keep wrists neutral and elbows controlled.",
+    "image": "assets/exercises/23.webp"
+  },
+  {
+    "group": "Biceps",
+    "name": "Barbell Curl",
+    "equipment": "Barbell",
+    "target": "Biceps",
+    "description": "Curl a barbell by bending the elbows.",
+    "cue": "Choose a comfortable grip; avoid leaning back.",
+    "image": "assets/exercises/24.webp"
+  },
+  {
+    "group": "Biceps",
+    "name": "Preacher Curl",
+    "equipment": "Machine",
+    "target": "Biceps",
+    "description": "Curl with upper arms supported on a pad.",
+    "cue": "Fit the seat to the pad; avoid forcing elbow extension.",
+    "image": "assets/exercises/25.webp"
+  },
+  {
+    "group": "Biceps",
+    "name": "Low Cable Curl",
+    "equipment": "Cable",
+    "target": "Biceps",
+    "description": "Curl a handle attached to a low pulley.",
+    "cue": "Keep tension controlled on the return.",
+    "image": "assets/exercises/26.webp"
+  },
+  {
+    "group": "Triceps",
+    "name": "Dumbbell Overhead Extension",
+    "equipment": "Dumbbell",
+    "target": "Triceps",
+    "description": "Extend the elbows with a dumbbell held overhead.",
+    "cue": "Use only a comfortable shoulder and elbow range.",
+    "image": "assets/exercises/27.webp"
+  },
+  {
+    "group": "Triceps",
+    "name": "Dumbbell Kickback",
+    "equipment": "Dumbbell",
+    "target": "Triceps",
+    "description": "Extend the elbow from a supported hinge.",
+    "cue": "Keep the upper arm still.",
+    "image": "assets/exercises/28.webp"
+  },
+  {
+    "group": "Triceps",
+    "name": "Close-grip Bench Press",
+    "equipment": "Barbell",
+    "target": "Triceps, chest",
+    "description": "A bench press with a comfortably narrower grip.",
+    "cue": "Use safety catches or a trained spotter.",
+    "image": "assets/exercises/29.webp"
+  },
+  {
+    "group": "Triceps",
+    "name": "Rope Pushdown",
+    "equipment": "Cable",
+    "target": "Triceps",
+    "description": "Press a rope handle down by extending the elbows.",
+    "cue": "Keep the upper arms near the torso.",
+    "image": "assets/exercises/30.webp"
+  },
+  {
+    "group": "Triceps",
+    "name": "Seated Triceps Extension",
+    "equipment": "Machine",
+    "target": "Triceps",
+    "description": "Extend the elbows with a supported machine.",
+    "cue": "Adjust seat and pad to fit your arms.",
+    "image": "assets/exercises/31.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Goblet Squat",
+    "equipment": "Dumbbell",
+    "target": "Quadriceps, glutes",
+    "description": "Squat while holding a dumbbell near the chest.",
+    "cue": "Use a comfortable depth with stable feet.",
+    "image": "assets/exercises/32.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Dumbbell Reverse Lunge",
+    "equipment": "Dumbbell",
+    "target": "Quadriceps, glutes",
+    "description": "Step backward into a controlled lunge.",
+    "cue": "Use support if balance is challenging.",
+    "image": "assets/exercises/33.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Barbell Squat",
+    "equipment": "Barbell",
+    "target": "Quadriceps, glutes",
+    "description": "Squat with a barbell in a rack.",
+    "cue": "Learn the setup with a coach and use rack safeties.",
+    "image": "assets/exercises/34.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Romanian Deadlift",
+    "equipment": "Barbell",
+    "target": "Hamstrings, glutes",
+    "description": "A hip-hinge movement with a barbell.",
+    "cue": "Learn a controlled hinge and avoid chasing depth.",
+    "image": "assets/exercises/35.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Leg Press",
+    "equipment": "Machine",
+    "target": "Quadriceps, glutes",
+    "description": "Press the platform from a seated or reclined position.",
+    "cue": "Adjust the machine; avoid forcing deep knee flexion.",
+    "image": "assets/exercises/36.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Leg Extension",
+    "equipment": "Machine",
+    "target": "Quadriceps",
+    "description": "Extend the knees against the machine pad.",
+    "cue": "Align the machine pivot and move without snapping the knees.",
+    "image": "assets/exercises/37.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Seated Leg Curl",
+    "equipment": "Machine",
+    "target": "Hamstrings",
+    "description": "Bend the knees against the machine resistance.",
+    "cue": "Adjust the pad and use a comfortable range.",
+    "image": "assets/exercises/38.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Standing Calf Raise",
+    "equipment": "Machine",
+    "target": "Calves",
+    "description": "Rise onto the balls of the feet with machine support.",
+    "cue": "Use a slow, comfortable movement and secure footing.",
+    "image": "assets/exercises/39.webp"
+  },
+  {
+    "group": "Legs",
+    "name": "Cable Glute Kickback",
+    "equipment": "Cable",
+    "target": "Glutes",
+    "description": "Extend one hip with a low pulley ankle attachment.",
+    "cue": "Stand securely and avoid arching the lower back.",
+    "image": "assets/exercises/40.webp"
+  },
+  {
+    "group": "Core",
+    "name": "Plank",
+    "equipment": "Bodyweight",
+    "target": "Abdominals, trunk stabilisers",
+    "description": "Support the body on forearms and toes.",
+    "cue": "Keep breathing and use an easier variation as needed.",
+    "image": "assets/exercises/41.webp"
+  },
+  {
+    "group": "Core",
+    "name": "Dead Bug",
+    "equipment": "Bodyweight",
+    "target": "Abdominals, trunk control",
+    "description": "Alternate opposite arm and leg movements while lying down.",
+    "cue": "Use a range that allows controlled trunk positioning.",
+    "image": "assets/exercises/42.webp"
+  },
+  {
+    "group": "Core",
+    "name": "Side Plank",
+    "equipment": "Bodyweight",
+    "target": "Obliques, trunk stabilisers",
+    "description": "Support the body sideways on one forearm.",
+    "cue": "Use bent-knee support if needed.",
+    "image": "assets/exercises/43.webp"
+  },
+  {
+    "group": "Core",
+    "name": "Cable Wood Chop",
+    "equipment": "Cable",
+    "target": "Obliques, trunk control",
+    "description": "Move a cable handle across the body in a controlled diagonal.",
+    "cue": "Avoid jerking or forcing rotation.",
+    "image": "assets/exercises/44.webp"
+  },
+  {
+    "group": "Core",
+    "name": "Pallof Press",
+    "equipment": "Cable",
+    "target": "Trunk stabilisers",
+    "description": "Press a cable handle forward while resisting rotation.",
+    "cue": "Use a stable stance and controlled resistance.",
+    "image": "assets/exercises/45.webp"
+  },
+  {
+    "group": "Core",
+    "name": "Machine Abdominal Crunch",
+    "equipment": "Machine",
+    "target": "Abdominals",
+    "description": "Flex the trunk against machine resistance.",
+    "cue": "Adjust the seat; avoid pulling on the neck.",
+    "image": "assets/exercises/46.webp"
+  },
+  {
+    "group": "Core",
+    "name": "Suitcase Carry",
+    "equipment": "Dumbbell",
+    "target": "Obliques, grip, trunk stabilisers",
+    "description": "Walk while holding a dumbbell at one side.",
+    "cue": "Keep the path clear and walk with control.",
+    "image": "assets/exercises/47.webp"
+  }
+]

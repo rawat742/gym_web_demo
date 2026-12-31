@@ -1,0 +1,304 @@
+{
+  "brand": "PALWAL FITNESS",
+  "tagline": "Strength. Discipline. Progress.",
+  "demo": true,
+  "announcement": "New member orientation available · Book your complimentary trial",
+  "contact": {
+    "address": "Palwal, Haryana, India — add your complete gym address",
+    "displayPhone": "Add gym phone number",
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "mapUrl": "",
+    "hours": [
+      "Monday–Saturday: 5:00 AM – 10:00 PM",
+      "Sunday: 7:00 AM – 12:00 PM"
+    ]
+  },
+  "leadEndpoint": "/api/lead",
+  "currency": "₹",
+  "heroSlides": [
+    {
+      "title": "BUILT FOR\nYOUR BEST.",
+      "description": "Train with purpose. Build strength, energy and confidence with expert coaching and a community that pushes you forward.",
+      "eyebrow": "TRAIN WITH PURPOSE"
+    },
+    {
+      "title": "SHOW UP.\nGET STRONGER.",
+      "description": "Challenge yourself in smart, supportive training sessions designed for your own fitness journey.",
+      "eyebrow": "FIND YOUR MOMENTUM"
+    },
+    {
+      "title": "YOUR SPACE.\nYOUR PACE.",
+      "description": "Explore a dedicated training floor, varied classes and the guidance to make movement your habit.",
+      "eyebrow": "MOVE WITH CONFIDENCE"
+    }
+  ],
+  "imageDiscovery": {
+    "maxHeroImages": 8,
+    "extensions": [
+      "webp",
+      "jpg",
+      "jpeg",
+      "png"
+    ]
+  },
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Certified coaches"
+    },
+    {
+      "value": "17h",
+      "label": "Daily weekday access"
+    },
+    {
+      "value": "3",
+      "label": "Membership options"
+    }
+  ],
+  "plans": [
+    {
+      "name": "Monthly",
+      "months": 1,
+      "price": 1499,
+      "tagline": "Flexible, month to month.",
+      "popular": false,
+      "features": [
+        "Full gym floor access",
+        "Cardio & strength equipment",
+        "Group classes",
+        "New member orientation"
+      ]
+    },
+    {
+      "name": "Quarterly",
+      "months": 3,
+      "price": 3599,
+      "tagline": "Build a consistent routine.",
+      "popular": true,
+      "features": [
+        "Everything in Monthly",
+        "Priority class booking",
+        "One coach check-in",
+        "Quarterly progress review"
+      ]
+    },
+    {
+      "name": "Annual",
+      "months": 12,
+      "price": 11999,
+      "tagline": "Commit to the long game.",
+      "popular": false,
+      "features": [
+        "Everything in Quarterly",
+        "Two additional check-ins",
+        "Member workshop access",
+        "Annual progress review"
+      ]
+    }
+  ],
+  "categories": [
+    "Strength",
+    "Yoga",
+    "HIIT",
+    "Boxing"
+  ],
+  "schedule": [
+    {
+      "day": "Mon",
+      "time": "06:00 AM",
+      "name": "Strength Foundations",
+      "category": "Strength",
+      "coach": "Aarav",
+      "duration": "45 min"
+    },
+    {
+      "day": "Mon",
+      "time": "07:15 AM",
+      "name": "Power Flow Yoga",
+      "category": "Yoga",
+      "coach": "Meera",
+      "duration": "50 min"
+    },
+    {
+      "day": "Mon",
+      "time": "06:00 PM",
+      "name": "Full Body HIIT",
+      "category": "HIIT",
+      "coach": "Kabir",
+      "duration": "45 min"
+    },
+    {
+      "day": "Mon",
+      "time": "07:15 PM",
+      "name": "Boxing Fundamentals",
+      "category": "Boxing",
+      "coach": "Kabir",
+      "duration": "45 min"
+    },
+    {
+      "day": "Tue",
+      "time": "06:30 AM",
+      "name": "Cardio HIIT",
+      "category": "HIIT",
+      "coach": "Kabir",
+      "duration": "40 min"
+    },
+    {
+      "day": "Tue",
+      "time": "06:00 PM",
+      "name": "Upper Body Strength",
+      "category": "Strength",
+      "coach": "Aarav",
+      "duration": "45 min"
+    },
+    {
+      "day": "Wed",
+      "time": "07:00 AM",
+      "name": "Mindful Mobility Yoga",
+      "category": "Yoga",
+      "coach": "Meera",
+      "duration": "50 min"
+    },
+    {
+      "day": "Wed",
+      "time": "06:00 PM",
+      "name": "Boxing Technique",
+      "category": "Boxing",
+      "coach": "Kabir",
+      "duration": "45 min"
+    },
+    {
+      "day": "Thu",
+      "time": "06:00 AM",
+      "name": "Lower Body Strength",
+      "category": "Strength",
+      "coach": "Aarav",
+      "duration": "45 min"
+    },
+    {
+      "day": "Thu",
+      "time": "06:30 PM",
+      "name": "Athletic HIIT",
+      "category": "HIIT",
+      "coach": "Kabir",
+      "duration": "45 min"
+    },
+    {
+      "day": "Fri",
+      "time": "07:00 AM",
+      "name": "Power Flow Yoga",
+      "category": "Yoga",
+      "coach": "Meera",
+      "duration": "50 min"
+    },
+    {
+      "day": "Fri",
+      "time": "06:00 PM",
+      "name": "Strength Circuit",
+      "category": "Strength",
+      "coach": "Aarav",
+      "duration": "45 min"
+    },
+    {
+      "day": "Sat",
+      "time": "08:00 AM",
+      "name": "Weekend Boxing",
+      "category": "Boxing",
+      "coach": "Kabir",
+      "duration": "45 min"
+    },
+    {
+      "day": "Sat",
+      "time": "09:00 AM",
+      "name": "Full Body HIIT",
+      "category": "HIIT",
+      "coach": "Kabir",
+      "duration": "45 min"
+    },
+    {
+      "day": "Sun",
+      "time": "08:00 AM",
+      "name": "Recovery Yoga",
+      "category": "Yoga",
+      "coach": "Meera",
+      "duration": "50 min"
+    }
+  ],
+  "trainers": [
+    {
+      "name": "Aarav Sharma",
+      "role": "Strength & conditioning",
+      "certification": "Certification to be verified",
+      "experience": "Sample profile",
+      "image": "1"
+    },
+    {
+      "name": "Meera Singh",
+      "role": "Yoga & mobility",
+      "certification": "Certification to be verified",
+      "experience": "Sample profile",
+      "image": "2"
+    },
+    {
+      "name": "Kabir Verma",
+      "role": "Boxing & functional training",
+      "certification": "Certification to be verified",
+      "experience": "Sample profile",
+      "image": "3"
+    }
+  ],
+  "reviews": [
+    {
+      "title": "Member experience",
+      "quote": "Add a verified review about the gym environment, coaching and training experience.",
+      "author": "Review placeholder"
+    },
+    {
+      "title": "Personal progress",
+      "quote": "Add a consented member story about building a regular training routine.",
+      "author": "Story placeholder"
+    }
+  ],
+  "transformations": [
+    {
+      "label": "Strength journey",
+      "description": "Before and after photos can be added after written consent. Individual outcomes vary.",
+      "image": "1"
+    },
+    {
+      "label": "Movement journey",
+      "description": "Show training milestones safely, without weight-loss promises or appearance pressure.",
+      "image": "2"
+    }
+  ],
+  "slots": [
+    "5:00–8:00 AM",
+    "8:00–11:00 AM",
+    "11:00 AM–4:00 PM",
+    "4:00–7:00 PM",
+    "7:00–10:00 PM"
+  ],
+  "goals": [
+    "Build strength",
+    "Improve fitness / endurance",
+    "Learn correct technique",
+    "Improve mobility",
+    "Explore gym membership",
+    "Other"
+  ],
+  "policy": {
+    "privacy": "We use enquiry contact information only to respond to requests. Active gym members may have fee, payment, contact and general nutrition records stored in the gym database, accessible to authorized staff and the relevant member. Contact the gym for access or deletion requests. Do not submit medical details. Demo enquiry mode does not store submissions. Replace with your approved privacy policy before launch.",
+    "terms": "Sample policy: free trial availability is subject to scheduling and gym rules. Membership access and included services depend on your selected plan. Confirm the total price, taxes, joining fees, renewal conditions, cancellation and refund policy with the gym before purchase. No payment is collected on this website. Replace this sample with the gym's approved policy before going live."
+  },
+  "founder": {
+    "name": "",
+    "role": "Founder, Palwal Fitness",
+    "photo": "",
+    "journey": [],
+    "message": "",
+    "milestones": []
+  },
+  "siteUrl": "https://careerraftar.com"
+}

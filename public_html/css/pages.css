@@ -1,0 +1,71 @@
+/* Dedicated pages: shared brand, no cropping, flexible layout. */
+.inner-hero{padding:32px 0 38px;background:radial-gradient(ellipse at right,#293321,#101113 72%);border-bottom:1px solid var(--line)}
+.inner-hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:center}
+.back-link{display:inline-block;color:var(--muted);margin-bottom:20px;text-decoration:underline;text-underline-offset:4px}
+.inner-hero .eyebrow{margin-bottom:10px}
+.inner-hero h1{font-size:clamp(2.7rem,9.5vw,5.6rem);min-height:0;line-height:1.05;overflow-wrap:anywhere}
+.inner-hero p{max-width:630px;color:#c7ccc5;font-size:1.05rem;margin-top:18px}
+.inner-photo{margin:0;min-width:0;background:#191d18;border:1px solid #46533b;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9}
+.inner-photo img{width:100%;height:100%;object-fit:contain}
+.library-section{padding-block:32px 54px}
+.filter-panel{border:1px solid #41483b;background:linear-gradient(130deg,#21271d,#191c1c 72%);padding:20px;border-radius:var(--radius)}
+.filter-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:17px}
+.filter-heading h2,.library-results-head h2{font-family:Arial,Helvetica,sans-serif;font-size:1.45rem;text-transform:none;line-height:1.2;letter-spacing:-.025em}
+.reset-btn{background:none;border:0;color:var(--lime);text-decoration:underline;text-underline-offset:4px;padding:10px 0;font-size:.9rem}
+.filter-panel h3{font-size:.94rem;margin-bottom:10px;color:#d3d7d1}
+.muscle-filters{display:flex;flex-wrap:wrap;gap:7px}
+.muscle-chip{min-height:44px;border:1px solid #495145;background:#191c1b;border-radius:7px;font-size:.9rem;font-weight:700;padding:9px 13px;min-width:0;color:#d5dad1}
+.muscle-chip[aria-pressed="true"]{background:var(--lime);color:#101411;border-color:var(--lime)}
+.muscle-chip:hover{border-color:var(--lime)}
+.library-field-row{display:grid;grid-template-columns:minmax(0,1fr);gap:13px;margin-top:18px}
+.library-field-row label{display:flex;flex-direction:column;gap:7px;font-size:.94rem;font-weight:700;min-width:0}
+.library-field-row input,.library-field-row select{width:100%;min-width:0;border:1px solid #4c534b;background:#111412;padding:11px 12px;border-radius:7px;color:var(--text);min-height:48px}
+.library-field-row select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='m1 1 7 7 7-7' stroke='%23c9fa3e' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-position:right 14px center;background-repeat:no-repeat;padding-right:35px}
+.library-results-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:27px 0 14px}
+#result-count{font-size:.88rem;color:var(--muted);margin-top:5px}
+.exercise-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.exercise-card{display:flex;flex-direction:column;gap:12px;min-width:0;background:#1a1d1e;border:1px solid #3b423c;border-radius:12px;padding:20px;transition:border-color .15s}
+.exercise-card:hover{border-color:#687d4d}
+.exercise-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.exercise-meta span{font-weight:700;color:#cfdbbf;background:#252d22;border:1px solid #414f37;padding:4px 9px;border-radius:5px;font-size:.84rem}
+.exercise-meta span:last-child{color:#d4d9d3;background:#282c2d;border-color:#444a48}
+.exercise-card h3{font-size:1.22rem;line-height:1.3}
+.exercise-card .exercise-target{font-size:.89rem;color:var(--lime);font-weight:700}
+.exercise-card p{color:#c5cac4;line-height:1.6}
+.exercise-card details{margin-top:auto;border-top:1px solid #3a4238;padding-top:11px}
+.exercise-card summary{cursor:pointer;font-weight:700;color:#e5e8e1;min-height:44px;padding:8px 0;font-size:.9rem}
+.exercise-card details p{font-size:.95rem;padding:0 0 5px;color:#c0c8bb}
+.empty-results{text-align:center;padding:36px;border:1px dashed #46533b;border-radius:12px}
+.empty-results p{color:var(--muted);margin:8px 0 16px}
+.library-note{background:#171b17;border-left:4px solid var(--lime);padding:19px;margin-top:25px;border-radius:5px}
+.library-note p{color:#c4cbc1;margin-top:8px}
+.founder-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+.founder-photo{width:100%;aspect-ratio:4/5;max-height:490px;border:1px solid #4c563f;border-radius:var(--radius);background:radial-gradient(ellipse at top,#303d26,#171b17 70%);overflow:hidden}
+.founder-photo img{width:100%;height:100%;object-fit:contain}
+.founder-placeholder{display:flex;height:100%;min-height:220px;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:17px;padding:20px;color:#c3cac0}
+.founder-monogram{width:95px;height:95px;border:2px solid #70865a;border-radius:14px;display:grid;place-items:center;background:#24321c;color:var(--lime);font-size:3rem;font-weight:900}
+.founder-copy h2,.message-card h2{margin:9px 0 15px;overflow-wrap:anywhere}
+.founder-role{font-weight:700;color:var(--lime);margin-bottom:16px}
+.founder-journey p,.founder-message p{margin:0 0 12px;color:#cbd1c9;line-height:1.75;font-size:1.05rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.milestones{display:grid;gap:11px;margin-top:18px}
+.milestone{border-left:3px solid var(--lime);background:#1d231a;padding:14px;border-radius:4px}
+.milestone strong{color:var(--lime)}.milestone p{color:var(--muted);margin-top:4px}
+.message-section{background:#151915;border-top:1px solid #363d33}
+.message-card{padding:28px;border:1px solid #49563b;border-radius:var(--radius);background:linear-gradient(130deg,#232d1b,#191d19 65%);max-width:1000px}
+.signature{color:var(--lime);font-weight:800;margin-top:18px}
+.footer-brand .brand-mark{font-weight:900;font-size:1.1rem}
+@media(min-width:600px){.library-field-row{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:850px){.inner-hero{padding:48px 0 50px}.inner-hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px}.founder-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}.filter-panel{padding:26px}.message-card{padding:44px}}
+@media(min-width:1050px){.exercise-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:360px){.inner-hero h1{font-size:2.5rem}.filter-panel,.exercise-card,.message-card{padding:15px}.muscle-chip{font-size:.84rem;padding:8px 9px}.founder-photo{aspect-ratio:1}}
+
+.exercise-card>img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#141714;border:1px solid var(--line);border-radius:7px}
+
+/* Image-led library cards. Contain preserves the complete pose and equipment. */
+.exercise-card{padding:0;overflow:hidden;gap:0}
+.exercise-visual{margin:0;background:#151915;width:100%;aspect-ratio:4/3;display:grid;place-items:center;border-bottom:1px solid #3b423c;overflow:hidden}
+.exercise-visual img{display:block;width:100%;height:100%;object-fit:contain}
+.exercise-card-body{display:flex;flex-direction:column;gap:12px;padding:19px;flex:1;min-width:0}
+.image-disclosure{font-size:.86rem;color:var(--muted);margin-top:5px}
+.founder-monogram img{width:74px;height:74px;object-fit:contain}
+@media(max-width:360px){.exercise-card{padding:0}.exercise-card-body{padding:15px}}
