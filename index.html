@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101113">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+  <title>Palwal Fitness | Strength & Fitness Club</title>
+  <meta name="description" content="Discover gym membership plans, weekly fitness classes and personal coaching at Palwal Fitness. Request a free trial.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Palwal Fitness — Built for your best">
+  <meta property="og:description" content="Train with purpose. Explore strength, cardio, functional training and coaching.">
+  <meta property="og:image" content="https://careerraftar.com/assets/hero/1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="/js/navigation.js" defer></script>
+  <script src="/js/app.js" type="module"></script>
+<link rel="canonical" href="https://careerraftar.com/">
+<meta property="og:url" content="https://careerraftar.com/">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="announcement" id="announcement">New member orientation available · Book your complimentary trial</div>
+  <div class="nav-shell container">
+    <a class="brand" href="/" aria-label="Palwal Fitness home"><span class="brand-mark"><img src="/assets/favicon.svg" alt="" width="48" height="48"></span><span><strong data-brand>PALWAL FITNESS</strong><small>FITNESS & STRENGTH</small></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="/#memberships">Memberships</a><a href="/#schedule">Classes</a><a href="/exercises">Exercise Library</a><a href="/#trainers">Coaches</a><a href="/#transformations">Transformation</a><a href="/about">About</a><a href="/#fitness-tools">Fitness tools</a><a href="/#location">Contact</a>
+      <div class="login-dropdown">
+        <button type="button" class="login-toggle" aria-expanded="false" aria-controls="login-links">Login <span class="login-chevron" aria-hidden="true"></span></button>
+        <div class="login-links" id="login-links" hidden>
+          <a href="/admin">Admin Login</a>
+          <a href="/member">Member Login</a>
+        </div>
+      </div>
+    </nav>
+    <button class="btn btn-primary header-cta" data-open-trial aria-label="Book Free Trial"><span class="cta-full">Book Free Trial</span><span class="cta-short" aria-hidden="true">Free Trial</span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-label="Welcome to Palwal Fitness">
+    <div class="container hero-inner">
+      <div class="hero-media">
+        <div class="hero-visual" id="hero-visual" aria-hidden="true"></div>
+        <div class="slide-control" aria-label="Slideshow controls">
+        <button type="button" id="prev-slide" aria-label="Previous slide">‹</button><div id="slide-dots" class="slide-dots"></div><button type="button" id="next-slide" aria-label="Next slide">›</button><button type="button" id="pause-slide" aria-label="Pause slideshow">Ⅱ</button>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <div class="kicker"><span class="line"></span><span id="hero-eyebrow">TRAIN WITH PURPOSE</span></div>
+        <h1 id="hero-title">BUILT FOR<br><em>YOUR BEST.</em></h1>
+        <p id="hero-description">Train with purpose. Build strength, energy and confidence with expert coaching and a community that pushes you forward.</p>
+        <div class="hero-actions"><button class="btn btn-primary btn-large" data-open-trial>Book Free Trial</button><a class="btn btn-outline btn-large" href="/#memberships">View Membership Plans</a></div>
+      </div>
+    </div>
+    <div class="stats-wrap"><div class="container stats" id="stats"></div></div>
+  </section>
+  <section class="section plans-section" id="memberships">
+    <div class="container">
+      <div class="section-top center"><div class="eyebrow">MEMBERSHIP</div><h2>INVEST IN <em>YOURSELF.</em></h2><p>Choose a membership that suits your routine. Compare what is included before committing.</p></div>
+      <div class="billing-wrap"><div class="segmented" role="group" aria-label="Price display"><button type="button" class="active" data-billing="term" aria-pressed="true">Plan total</button><button type="button" data-billing="month" aria-pressed="false">Monthly equivalent</button><button type="button" data-billing="year" aria-pressed="false">Annual equivalent</button></div></div>
+      <div class="plan-grid" id="plan-grid"></div>
+      <p class="small-note" id="pricing-note">Illustrative prices only · Confirm taxes, joining fees and actual membership terms before purchase.</p>
+    </div>
+  </section>
+  <section class="section schedule-section" id="schedule">
+    <div class="container">
+      <div class="section-top"><div><div class="eyebrow">WEEKLY TIMETABLE</div><h2>MAKE TIME <em>TO TRAIN.</em></h2></div><p>Find a class that fits your day. Select a day and training category to explore the schedule.</p></div>
+      <div class="schedule-panel">
+        <div id="day-filter" class="day-filter" role="group" aria-label="Day of week"></div>
+        <div id="category-filter" class="category-filter" role="group" aria-label="Training category"></div>
+        <div class="table-wrap"><table><caption class="sr-only">Class schedule</caption><thead><tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Coach</th><th scope="col">Duration</th><th scope="col"><span class="sr-only">Request trial</span></th></tr></thead><tbody id="schedule-body"></tbody></table></div>
+        <p class="small-note schedule-note" id="schedule-note">Sample timetable · Class availability is subject to confirmation.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section discovery-section" aria-labelledby="discover-exercises">
+    <div class="container discovery-panel"><div><div class="eyebrow">LEARN THE MOVEMENTS</div><h2 id="discover-exercises">TRAIN WITH <em>KNOWLEDGE.</em></h2><p>Explore exercises by muscle group and equipment, from dumbbell chest presses to cable rows and leg machines.</p></div><a class="btn btn-primary btn-large" href="/exercises">Explore Exercise Library</a></div>
+  </section>
+  <section class="section trainers-section" id="trainers">
+    <div class="container"><div class="section-top"><div><div class="eyebrow">MEET THE TEAM</div><h2>COACHES WHO <em>CARE.</em></h2></div><p>Expertise, encouragement and thoughtful guidance at every stage of your journey.</p></div>
+      <div class="trainer-grid" id="trainer-grid"></div><p class="small-note" id="trainer-note">Illustrative profiles — replace with verified coach names, certifications and experience.</p>
+    </div>
+  </section>
+  <section class="section community-section" id="transformations"><span id="community" aria-hidden="true"></span>
+    <div class="container"><div class="section-top"><div><div class="eyebrow">MEMBER JOURNEYS</div><h2>TRANSFORMATION <em>STORIES.</em></h2></div><p>Every journey is different. Celebrate consistency, confidence and milestones.</p></div>
+      <div class="community-grid"><div id="transform-grid" class="transformation-grid"></div><div id="review-grid" class="review-grid"></div></div>
+      <p class="small-note">Member photos, testimonials and identifying details may be published only with clear permission. Individual results vary.</p>
+    </div>
+  </section>
+  <section class="section tools-section" id="fitness-tools">
+    <div class="container tools-layout">
+      <div><div class="eyebrow">KNOW YOUR BASELINE</div><h2>FITNESS <em>TOOLS.</em></h2><p>Explore simple adult BMI and daily energy maintenance estimates. Your results stay in your browser.</p><p class="medical-note">Educational estimates only, not medical advice or a diet plan. BMI has limitations and does not measure body composition. These estimates are for adults, not children or pregnancy.</p></div>
+      <div class="calculator">
+        <div class="segmented" role="group" aria-label="Calculator type"><button type="button" class="active" data-calc="bmi" aria-pressed="true">BMI</button><button type="button" data-calc="energy" aria-pressed="false">Daily energy</button></div>
+        <form id="calc-form">
+          <div class="form-grid"><label>Height (cm)<input id="height" type="number" inputmode="decimal" min="120" max="230" step="0.1" placeholder="170" required></label><label>Weight (kg)<input id="weight" type="number" inputmode="decimal" min="35" max="250" step="0.1" placeholder="70" required></label></div>
+          <div id="energy-fields" hidden><div class="form-grid"><label>Age (years)<input id="age" type="number" min="18" max="80" placeholder="30" disabled></label><label>Equation input<select id="sex" disabled><option value="">Select</option><option value="m">Male</option><option value="f">Female</option></select></label></div><label>Activity level<select id="activity" disabled><option value="">Select</option><option value="1.2">Mostly sitting</option><option value="1.375">Lightly active</option><option value="1.55">Moderately active</option><option value="1.725">Very active</option></select></label></div>
+          <button class="btn btn-primary full-width" type="submit">Calculate estimate</button><output class="calc-result" id="calc-result" aria-live="polite"></output>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="trial-banner"><div class="container banner-inner"><div><div class="eyebrow">YOUR FIRST STEP</div><h2>READY TO <em>GET STARTED?</em></h2><p>See the space, meet the team and explore your training options.</p></div><button class="btn btn-primary btn-large" data-open-trial>Book Free Trial</button></div></section>
+  <section class="section location-section" id="location">
+    <div class="container location-grid"><div><div class="eyebrow">VISIT US</div><h2>YOUR NEXT <em>MOVE.</em></h2><div class="contact-details"><div><h3>Address</h3><p id="address"></p></div><div><h3>Opening hours</h3><p id="opening-hours"></p></div><div><h3>Talk to us</h3><p id="contact-phone"></p><div id="contact-actions" class="contact-actions"></div></div></div></div>
+    <div class="map-placeholder" id="map-placeholder"><span class="map-pin" aria-hidden="true">●</span><strong>Gym location</strong><p>Add the official map link in the site configuration.</p></div></div>
+  </section>
+</main>
+<footer><div class="container footer-top"><div><a class="brand" href="/"><span class="brand-mark"><img src="/assets/favicon.svg" alt="" width="48" height="48"></span><span><strong data-brand>PALWAL FITNESS</strong><small>FITNESS & STRENGTH</small></span></a><p>Strength. Discipline. Progress.</p></div><div class="footer-links"><a href="/#memberships">Memberships</a><a href="/#schedule">Classes</a><a href="/#trainers">Coaches</a><a href="/exercises">Exercise Library</a><a href="/#transformations">Transformation</a><a href="/about">About & Founder</a><a href="/#fitness-tools">Fitness tools</a><a href="/#location">Visit us</a><a href="/member">Member Login</a><a href="/admin">Admin Panel</a><button type="button" data-policy="privacy">Privacy</button><button type="button" data-policy="terms">Membership & refunds</button></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> <span data-brand>PALWAL FITNESS</span></span><span id="demo-disclosure">Demo site · Sample details and prices</span></div></footer>
+<dialog id="trial-dialog" class="modal" aria-labelledby="trial-title"><div class="modal-top"><div><div class="eyebrow">YOUR FIRST STEP</div><h2 id="trial-title">BOOK A FREE TRIAL</h2><p>Tell us how you would like to get started.</p></div><button class="close-button" type="button" data-close="trial-dialog" aria-label="Close trial form">×</button></div>
+  <form id="trial-form">
+    <label>Full name<input name="name" autocomplete="name" maxlength="80" minlength="2" required placeholder="Your name"></label>
+    <label>Phone / WhatsApp<input name="phone" autocomplete="tel" type="tel" inputmode="tel" maxlength="18" required placeholder="+91 98765 43210"></label>
+    <label>Preferred time<select name="slot" id="trial-slot" required><option value="">Choose a time</option></select></label>
+    <label>Your goal<select name="goal" id="trial-goal" required><option value="">Choose your goal</option></select></label>
+    <p id="trial-selection" hidden></p>
+    <div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <label class="checkbox-label"><input type="checkbox" name="consent" required> I agree to be contacted about this trial. <button type="button" data-policy="privacy">Privacy policy</button></label>
+    <p class="small-note" id="form-privacy-note">Demo mode: your information is not sent or saved.</p>
+    <button class="btn btn-primary full-width" type="submit">Request Free Trial</button><p class="form-error" id="form-error" role="alert"></p>
+  </form>
+  <div id="trial-confirmation" hidden role="status"><div class="confirm-mark">✓</div><h3 id="confirmation-title">Trial request ready</h3><p id="confirmation-message"></p><a id="whatsapp-send" class="btn btn-primary full-width" href="#" hidden target="_blank" rel="noopener noreferrer">Send via WhatsApp</a><button class="btn btn-outline full-width" type="button" data-close="trial-dialog">Done</button></div>
+</dialog>
+<dialog id="policy-dialog" class="modal policy-modal" aria-labelledby="policy-title"><div class="modal-top"><h2 id="policy-title">Privacy</h2><button type="button" class="close-button" data-close="policy-dialog" aria-label="Close policy">×</button></div><p id="policy-content"></p><button class="btn btn-outline full-width" data-close="policy-dialog" type="button">Close</button></dialog>
+<noscript><div class="noscript">JavaScript is required for editable content, schedule filters and enquiries. Contact the gym directly for details.</div></noscript>
+</body>
+</html>
